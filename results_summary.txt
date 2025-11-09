@@ -1,0 +1,46 @@
+# 🧾 Results Summary — Online Shopping Customer Behavior Analysis
+
+## 📊 Purchase Rates
+purchase_rates = {
+    "Returning_Customer": 0.254,
+    "New_Customer": 0.276
+}
+
+✅ Interpretation:
+- Returning customers purchased in ~25.4% of sessions.
+- New customers purchased in ~27.6% of sessions.
+- Both groups have comparable engagement, but new visitors show slightly higher conversion.
+
+---
+
+## 🔗 Strongest Correlation (Returning Customers)
+top_correlation = {
+    "pair": ("Informational_Duration", "ProductRelated_Duration"),
+    "correlation": 0.345
+}
+
+✅ Interpretation:
+- Time spent on **Informational** and **Product** pages is moderately correlated.
+- Returning customers who explore product details tend to spend more time reading company info.
+
+---
+
+## 🎯 Campaign Probability Estimate
+prob_at_least_100_sales = 0.872
+
+✅ Interpretation:
+- With a 15% campaign boost, there’s an **87.2% chance** of achieving at least **100 sales** from 500 returning-customer sessions.
+- This suggests the campaign is statistically likely to succeed.
+
+---
+
+## 🧠 Key Insights
+1. Returning and new customers show similar conversion behavior.
+2. Strong cross-engagement exists between informational and product browsing.
+3. Probability modeling provides clear expectations for campaign outcomes.
+
+---
+
+📅 *Generated using Python (Pandas, NumPy, SciPy, Matplotlib)*  
+👤 *Author: Utkarsh Ranjan*  
+🔗 *Project Repository: https://github.com/yourusername/online_shopping_analysis*

@@ -1,0 +1,6 @@
+﻿"index","SessionID","Administrative","Administrative_Duration","Informational","Informational_Duration","ProductRelated","ProductRelated_Duration","BounceRates","ExitRates","PageValues","SpecialDay","Weekend","Month","CustomerType","Purchase"
+"0","1","0","0","0","0","1","0","0.2","0.2","0","0","False","Feb","Returning_Customer","0"
+"1","2","0","0","0","0","2","64","0","0.1","0","0","False","Feb","Returning_Customer","0"
+"2","3","0","0","0","0","1","0","0.2","0.2","0","0","False","Feb","Returning_Customer","0"
+"3","4","0","0","0","0","2","2.666666667","0.05","0.14","0","0","False","Feb","Returning_Customer","0"
+"4","5","0","0","0","0","10","627.5","0.02","0.05","0","0","True","Feb","Returning_Customer","0"
